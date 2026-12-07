@@ -1,0 +1,15 @@
+date 2026-12-07T17:29:18Z
+Succeeded
+B1
+Running
++155s conteneur 2486ef9a1d9d
+stable : 2486ef9a1d9d apres 402s
+palier 2 (relance) users=20 debut 2026-12-07T17:37:09Z
+palier 2 (relance) fin 2026-12-07T17:40:12Z
+conteneur avant 2486ef9a1d9d apres 2486ef9a1d9d
+points: 4
+[{"d":[["2026-12-07T17:37:00Z",13.0,13.0],["2026-12-07T17:38:00Z",40.0,40.0],["2026-12-07T17:39:00Z",52.0,52.0],["2026-12-07T17:40:00Z",42.0,42.0]],"m":"CpuPercentage"},{"d":[["2026-12-07T17:37:00Z",81.0,81.0],["2026-12-07T17:38:00Z",80.0,80.0],["2026-12-07T17:39:00Z",81.0,81.0],["2026-12-07T17:40:00Z",81.0,81.0]],"m":"MemoryPercentage"}]
+Http5xx [0.0,0.0,0.0,0.0]
+attributions restantes sur le registre : 0
+exists rg-dermascan-s4-djabou : false
+groupes restants : rg-dermascan-s1-djabou 

@@ -143,9 +143,14 @@ URL : `https://dermascan-api-s4-djabou.azurewebsites.net` (plan B1, francecentra
 |---|---|---|---|---|---|---|
 | S4, 1 (relance) | 10 | 2,45 | 120 | 340 | 660 | 0 |
 | S4, 2 | 20 | 4,44 | 170 | 3 200 | 4 800 | 0 |
+| S4, 2 (relance, avec processeur) | 20 | 4,60 | 130 | 970 | 3 900 | 0 |
 | S3, même nombre d'utilisateurs | 10 | 2,46 | 65 | 220 | 360 | 0 |
 
-Ligne `Aggregated`. Sur `/predict` seul à 10 utilisateurs : S4 p50 130 ms et p95 370 ms, S3 p50 69 ms et p95 230 ms. `Http5xx` : 0 pendant les deux premiers paliers lancés ; mémoire du plan d'environ 81 %. Processeur du plan au palier 2 : **non relevé** avant la suppression du groupe (maximum de 75 % observé pendant le premier palier, perturbé).
+Ligne `Aggregated`. Sur `/predict` seul à 10 utilisateurs : S4 p50 130 ms et p95 370 ms, S3 p50 69 ms et p95 230 ms. `Http5xx` : 0 pendant les deux premiers paliers lancés ; mémoire du plan d'environ 81 %. 
+
+**Relance du palier 2** (17:37 à 17:40 UTC, après redéploiement, conteneur inchangé pendant le test ; `sorties/azure_relance_palier2.txt`) : processeur du plan **52 % au maximum** par minute, mémoire 81 %, `Http5xx` 0. Sur `/predict` seul : p50 150 ms, p95 1 000 ms. J'avais supprimé le premier groupe sans relever le processeur à ce palier. L'écart de p95 avec le premier passage (3 200 contre 970 ms) montre que la queue de latence varie beaucoup d'un test à l'autre.
+
+Le processeur n'est pas saturé alors que le p95 monte : mon hypothèse est une file d'attente derrière l'unique worker Gunicorn, non vérifiée.
 
 Le palier 2 a été lancé avant la relance du palier 1, après le remplacement du conteneur.
 
@@ -172,6 +177,8 @@ Le palier 2 a été lancé avant la relance du palier 1, après le remplacement 
 | `az group exists` sur le groupe du registre | `true` |
 | Tags du registre après nettoyage | `1.0.0`, `2.0.0`, `s3-backup` |
 | Point de reprise et session Colab | sans objet : entraînement sur mon poste |
-| Crédit restant et écart avec S3 | **À COMPLÉTER** : `____` |
+| Crédit restant (7 décembre 2026) | 27 € sur 91 € ; 11,52 € de coûts en décembre. Pas de relevé séparé entre S3 et S4, faits le même jour |
+
+Le groupe a ensuite été recréé pour la relance du palier 2, puis détruit de la même façon (attribution supprimée, `exists` à `false`).
 
 **Question 7.1.** L'abonnement contient plusieurs groupes aux noms proches, dont celui du registre, qu'il ne faut jamais détruire. La garde refuse tout autre groupe que `rg-dermascan-s4-*`, même si `$RG` a été écrasé par un ancien terminal.
