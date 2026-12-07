@@ -1,0 +1,21 @@
+Azure for Students
+rg-dermascan-s1-djabou
+rg-dermascan-s3-djabou
+Login Succeeded
+3994149e60e0: Pushed
+46ffdf21cf17: Pushed
+966b3c97a050: Pushed
+9e682f8d8ac1: Pushed
+a0e2b383f6aa: Pushed
+13868dc76ef8: Pushed
+f4edc3a604bd: Pushed
+2.0.0: digest: sha256:c093e168414a55f8b2c86e1fcb770aea6725f6f2fff9f193567f50382287986c size: 3670
+duree push 68 s
+Result
+---------
+1.0.0
+2.0.0
+s3-backup
+sha256:c093e168414a55f8b2c86e1fcb770aea6725f6f2fff9f193567f50382287986c
+WARNING: Command group 'acr manifest' is in preview and under development. Reference and support levels: https://aka.ms/CLI_refstatus
+341584227

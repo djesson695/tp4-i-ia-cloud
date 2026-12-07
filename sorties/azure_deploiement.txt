@@ -1,0 +1,14 @@
+region francecentral
+Succeeded
+WARNING: Readonly attribute name will be ignored in class <class 'azure.mgmt.web.v2023_01_01.models._models_py3.AppServicePlan'>
+plan-dermascan-s4-djabou	B1
+WARNING: App settings have been redacted. Use `az webapp/logicapp/functionapp config appsettings list` to view.
+Running
+WARNING: App settings have been redacted. Use `az webapp/logicapp/functionapp config appsettings list` to view.
+principalId a779f5c4-abf7-4a71-845e-2d4854a3ecad
+restart 16:53:29
++20s 000
++48s 000
++76s 000
++104s 000
++112s 200

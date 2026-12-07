@@ -1,0 +1,5 @@
+URL : https://dermascan-api-s4-djabou.azurewebsites.net  (2026-12-07T17:03:14Z)
+--- /health
+{"hostname":"b115d8b9d8e5","model_loaded":true,"service":"isic-vignettes-api","status":"ok","uptime_seconds":344.0}
+--- /predict
+{"decision":"a_examiner","probabilite_maligne":0.068065,"rappel_cible":0.9,"seuil":0.00038182637560628586,"version_modele":"2.0.0"}

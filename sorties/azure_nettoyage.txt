@@ -1,0 +1,12 @@
+Name                      ResourceGroup           Location       Type                       Status
+------------------------  ----------------------  -------------  -------------------------  --------
+plan-dermascan-s4-djabou  rg-dermascan-s4-djabou  francecentral  Microsoft.Web/serverFarms
+dermascan-api-s4-djabou   rg-dermascan-s4-djabou  francecentral  Microsoft.Web/sites
+attributions restantes pour a779f5c4-abf7-4a71-845e-2d4854a3ecad : 0
+exists rg-dermascan-s4-djabou : false
+exists rg-dermascan-s1-djabou : true
+1.0.0 2.0.0 s3-backup 
+Untagged: acrdermascandjabou.azurecr.io/dermascan-api:2.0.0
+Untagged: acrdermascandjabou.azurecr.io/dermascan-api@sha256:c093e168414a55f8b2c86e1fcb770aea6725f6f2fff9f193567f50382287986c
+0
+2.0.0 1.0.0 test 

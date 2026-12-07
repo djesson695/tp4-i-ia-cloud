@@ -1,0 +1,8 @@
+palier 1 users=10 debut 2026-12-07T16:56:42Z
+palier 1 fin 2026-12-07T16:59:47Z
+palier 2 users=20 debut 2026-12-07T16:59:47Z
+palier 2 fin 2026-12-07T17:02:48Z
+sequentiel (2e releve) n 20 p50 220.459 ms p95 259.204 ms
+palier 1 (relance) users=10 debut 2026-12-07T17:03:42Z
+palier 1 (relance) fin 2026-12-07T17:06:42Z
+conteneur avant b115d8b9d8e5 apres b115d8b9d8e5

@@ -1,0 +1,40 @@
+[cpu] entrainement 4236 (235 pos), validation 1058 (59 pos), chargement 3.8 s
+reprise a l'epoque 3
+epoque 3 phase tete perte_entrainement 0.1765 pr_auc 0.3329 roc_auc 0.8318 pauc_80 0.0883 duree_s 91.7132
+epoque 4 phase tete perte_entrainement 0.1716 pr_auc 0.3681 roc_auc 0.8568 pauc_80 0.1042 duree_s 87.6135
+epoque 5 phase degel perte_entrainement 0.1806 pr_auc 0.4493 roc_auc 0.8777 pauc_80 0.1064 duree_s 120.0507
+epoque 6 phase degel perte_entrainement 0.1275 pr_auc 0.3649 roc_auc 0.8178 pauc_80 0.0791 duree_s 115.1625
+epoque 7 phase degel perte_entrainement 0.1072 pr_auc 0.4857 roc_auc 0.8845 pauc_80 0.1085 duree_s 118.0585
+epoque 8 phase degel perte_entrainement 0.0892 pr_auc 0.4898 roc_auc 0.9027 pauc_80 0.1250 duree_s 118.7007
+{
+  "seuil_brut": 0.016320787090161312,
+  "seuil": 0.00038182637560628586,
+  "correction_logit": -3.7713024036859,
+  "metriques": {
+    "pr_auc": 0.48980304597447444,
+    "roc_auc": 0.9027332417162925,
+    "pauc_80": 0.1250029690707657,
+    "hasard_pr_auc": 0.055765595463137994,
+    "rappel_au_seuil": 0.9152542372881356,
+    "precision_au_seuil_validation": 0.1651376146788991,
+    "precision_projetee_prevalence_reelle": 0.004513376058705849,
+    "lesions_examinees_par_maligne_reelle": 222,
+    "matrice_confusion_validation": {
+      "VP": 54,
+      "FP": 273,
+      "FN": 5,
+      "VN": 726
+    }
+  },
+  "latence_inference_lot1": {
+    "cpu": {
+      "p50_ms": 17.03458299743943,
+      "p95_ms": 40.41820610582359
+    }
+  },
+  "controle": {
+    "isic_id": "ISIC_0104229",
+    "probabilite_maligne": 0.068066
+  }
+}
+duree totale 671 s, RAM max 954 Mo, model/modele.pt 44.8 Mo

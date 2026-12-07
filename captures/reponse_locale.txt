@@ -1,0 +1,7 @@
+hors ligne : premier 200 apres 44.48 s
+avec reseau : premier 200 apres 31.85 s
+{"architecture":"resnet18","echantillonnage":{"graine":42,"manifeste":"manifeste_echantillon.csv","methode":"tous les positifs + negatifs tires uniformement sans remise (pandas.sample)","n_negatifs":5000,"n_negatifs_disponibles":217183,"n_positifs":294,"sha256_manifeste":"64d2e25ddd474269d41e9437b7fc79d857d032b5a683e313db61bf91b3e07711","source":"ISIC 2024 SLICE-3D Permissive, licence CC-BY 4.0","taux_negatifs":0.023022059737640606},"entraine_le":"2026-11-20T12:34:57","metriques":{"hasard_pr_auc":0.055765595463137994,"lesions_examinees_par_maligne_reelle":222,"matrice_confusion_validation":{"FN":5,"FP":273,"VN":726,"VP":54},"pauc_80":0.1250029690707657,"pr_auc":0.48980304597447444,"precision_au_seuil_validation":0.1651376146788991,"precision_projetee_prevalence_reelle":0.004513376058705849,"rappel_au_seuil":0.9152542372881356,"roc_auc":0.9027332417162925},"prevalence_entrainement":0.055534567434831886,"prevalence_reelle":0.0013518670939915486,"rappel_cible":0.9,"seuil":0.00038182637560628586,"sha256_poids":"a768d76615aff682484037b62af0a1967ea8326d4a3c25a3994c67f283158717","taille_entree":128,"version":"2.0.0","version_deployee":"2.0.0"}
+image ISIC_0104229
+{"decision":"a_examiner","probabilite_maligne":0.068065,"rappel_cible":0.9,"seuil":0.00038182637560628586,"version_modele":"2.0.0"}
+sans image : 400
+pas une image : 400

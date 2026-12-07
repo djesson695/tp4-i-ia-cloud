@@ -1,0 +1,20 @@
+M3 flux reel 0.9986481329060084 echantillon 0.9444654325651681 validation 0.944234404536862
+M4 par patient: val 1058 pos 59 patients 109 communs 0
+M4 ligne a ligne: val 1059 pos 59 patients 394 communs 384
+M5 (64, 3, 128, 128) torch.float32 -2.1179039478302 2.248908281326294 0.5310221314430237 0.6479597091674805
+M11 VP 54 FN 5 FP 273 VN 726 somme 1058 n 1058 {'VP': 54, 'FP': 273, 'FN': 5, 'VN': 726}
+M12 rappel 0.9152542372881356 precision 0.1651376146788991 TFP 0.2732732732732733 part examinee 0.30907372400756145
+   seuil 0.5 VP 26 FP 21 rappel 0.4407 precision 0.5532
+   seuil 0.1 VP 43 FP 76 rappel 0.7288 precision 0.3613
+   seuil 0.05 VP 47 FP 130 rappel 0.7966 precision 0.2655
+   seuil 0.01632 VP 54 FP 273 rappel 0.9153 precision 0.1651
+   seuil 0.01 VP 55 FP 367 rappel 0.9322 precision 0.1303
+M13 beta 0.023022059737640606 ln -3.7713024036859 seuil recal 0.00038182637560628586 decisions changees 0
+   precision projetee 0.004513376058705849 examinees/maligne 221.56363373955966
+Q4.4 brute+seuil recal part examinee 0.9310018903591682 rappel 0.9830508474576272
+Q4.4 recal+seuil brut part examinee 0.04914933837429111 rappel 0.4745762711864407
+M14 PR-AUC 0.48980304597447444 hasard 0.055765595463137994 reponderee 0.044820140143321294 hasard reel 0.001357815017330069
+M20 manifeste 5294 {'3D: white': 0.5523, '3D: XP': 0.4477}
+M20 positifs 294 {'3D: white': 0.6633, '3D: XP': 0.3367}
+M20 archive 217477 {'3D: white': 0.5273, '3D: XP': 0.4727}
+M20 S2 401059 {'3D: XP': 0.7129, '3D: white': 0.2871}

@@ -1,0 +1,15 @@
+S2 arch: amd64  S4 arch: amd64
+S2 premier 200 apres 25.36 s
+{"decision":"pas_de_signalement","probabilite_maligne":0.101037,"rappel_cible":0.8,"seuil":0.46185670458394634,"version_modele":"1.0.0"}
+
+n 50 p50 74.676 ms  p95 79.559 ms
+CONTAINER ID   NAME             CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O    PIDS
+073dfe58e534   s2-comparaison   0.16%     362.8MiB / 3.828GiB   9.26%     109kB / 39.5kB   127MB / 0B   18
+total 12
+-rw-r--r-- 1 appuser appuser 9514 Nov 19 07:50 modele.joblib
+REPOSITORY      TAG       IMAGE ID       CREATED         SIZE
+dermascan-api   2.0.0     f7ef1eca508b   8 minutes ago   1.08GB
+dermascan-api   1.0.0     0d75b327ef36   2 weeks ago     512MB
+dermascan-api   test      3071c32a2c96   5 weeks ago     237MB
+REPOSITORY                                    TAG       IMAGE ID       CREATED       SIZE
+acrdermascandjabou.azurecr.io/dermascan-api   1.0.0     aa8a84bbe6a8   2 weeks ago   466MB

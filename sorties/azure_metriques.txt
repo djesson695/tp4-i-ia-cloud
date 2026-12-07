@@ -1,0 +1,6 @@
+[{"m":"CpuPercentage","v":[75.0,57.0]},{"m":"MemoryPercentage","v":[79.0,81.0]}]
+[0.0,0.0,0.0,0.0,0.0,0.0,0.0]
+Name                      ResourceGroup           Location       Type                       Status
+------------------------  ----------------------  -------------  -------------------------  --------
+plan-dermascan-s4-djabou  rg-dermascan-s4-djabou  francecentral  Microsoft.Web/serverFarms
+dermascan-api-s4-djabou   rg-dermascan-s4-djabou  francecentral  Microsoft.Web/sites
