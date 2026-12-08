@@ -135,7 +135,7 @@ URL : `https://dermascan-api-s4-djabou.azurewebsites.net` (plan B1, francecentra
 | Image de contrôle | probabilité 0,068065, `a_examiner` |
 | 20 appels successifs, p50 / p95 | 220 / 259 ms |
 
-**Incident observé.** La plateforme a remplacé le conteneur peu après le déploiement (nouveau démarrage à 16:56:27 UTC, sonde réussie après 74 s, ancien conteneur arrêté à 16:58:06). Je n'ai pas identifié la cause. Mes 20 premiers appels (p50 1 611 ms) et le premier palier tombaient pendant cette période : je les ai refaits. L'ancien palier est conservé sous `palier_s4_1perturbe*` (p95 4 300 ms, aucun échec).
+**Incident observé.** La plateforme a remplacé le conteneur peu après le déploiement (nouveau démarrage à 16:56:27 UTC, sonde réussie après 74 s, ancien conteneur arrêté à 16:58:06). Je n'ai pas identifié la cause. Mes 20 premiers appels (p50 1 611 ms) et le premier palier tombaient pendant cette période : je les ai refaits. L'ancien palier est conservé sous `charge/*/palier_s4_1perturbe*` (p95 4 300 ms, aucun échec).
 
 ### Mesure 19 : charge
 
